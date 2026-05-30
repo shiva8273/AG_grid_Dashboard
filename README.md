@@ -13,7 +13,6 @@ A production-grade employee management dashboard built with React + AG Grid (cli
 - Quick global search across all fields
 - Department filter pills (client-side)
 - Stat cards: headcount, avg performance, avg salary, total projects
-- Department breakdown bar chart
 - CSV export via AG Grid API
 - Custom cell renderers: avatar initials, rating bars, skill tags, status pills
 - Dark, professional aesthetic
@@ -39,7 +38,6 @@ npm run build
 src/
 ├── components/
 │   ├── columnDefs.jsx     # AG Grid column definitions + cell renderers
-│   ├── DepartmentBar.jsx  # Department breakdown chart
 │   ├── EmployeeGrid.jsx   # AG Grid wrapper component
 │   └── StatCard.jsx       # KPI stat card
 ├── data/
