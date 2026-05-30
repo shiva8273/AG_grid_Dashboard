@@ -1,0 +1,85 @@
+/* src/styles/globals.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: #060d1a;
+  color: #e2e8f0;
+  font-family: 'Inter', -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #0f172a; }
+::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #475569; }
+
+/* AG Grid overrides */
+.ag-theme-alpine-dark .ag-header-cell-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b !important;
+}
+
+.ag-theme-alpine-dark .ag-floating-filter-input {
+  background: #0f172a !important;
+  color: #94a3b8 !important;
+  border: 1px solid #1e293b !important;
+  border-radius: 6px !important;
+  font-size: 12px !important;
+}
+
+.ag-theme-alpine-dark .ag-row {
+  border-bottom: 1px solid #0f172a !important;
+}
+
+.ag-theme-alpine-dark .ag-cell {
+  display: flex;
+  align-items: center;
+  overflow: hidden !important;
+  line-height: 1;
+}
+
+.ag-theme-alpine-dark .ag-cell-wrapper,
+.ag-theme-alpine-dark .ag-cell-value {
+  overflow: hidden;
+  width: 100%;
+}
+
+.ag-theme-alpine-dark .ag-paging-panel {
+  border-top: 1px solid #1e293b !important;
+  color: #64748b !important;
+  font-size: 12px !important;
+}
+
+.ag-theme-alpine-dark .ag-paging-button {
+  color: #64748b !important;
+}
+
+.ag-theme-alpine-dark .ag-paging-button:hover {
+  color: #6366f1 !important;
+}
+
+.ag-theme-alpine-dark .ag-icon {
+  color: #475569 !important;
+}
+
+.ag-theme-alpine-dark .ag-filter-toolpanel-header,
+.ag-theme-alpine-dark .ag-column-drop-title,
+.ag-theme-alpine-dark .ag-column-panel-header-label {
+  color: #94a3b8 !important;
+}
